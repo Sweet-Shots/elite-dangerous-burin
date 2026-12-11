@@ -199,6 +199,6 @@ Use the button in the Quick Start section.
 
 ---
 
-*Elite Dangerous · Updated 2026-12-10 · Shared under the MIT License*
+*Elite Dangerous · Updated 2026-12-11 · Shared under the MIT License*
 
-<!-- updated 2026-12-10 -->
+<!-- updated 2026-12-11 -->
